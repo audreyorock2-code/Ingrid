@@ -1,0 +1,27 @@
+form{
+    width:20%;
+    height:90vh;
+    left:40%;
+    top:75px;
+    gap:100%;
+    position: absolute;
+    position: relative;
+    border-radius:10px;
+    border:2px solid black;
+}
+
+.pl{
+    width:20%;
+    height:50px;
+    border:1px solid black;
+    background: url("./logo-apple-appstore.svg");
+    background-position:center;
+    background-size: cover;
+    margin-left:120px;
+    margin-top:25px;
+
+}
+
+h2{
+    margin-left:40px;
+}
